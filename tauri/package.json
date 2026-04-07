@@ -22,7 +22,7 @@
     "@open-wc/testing": "^4.0.0",
     "@esm-bundle/chai": "^4.3.4-fix.0",
     "typescript": "^5.4.5",
-    "vite": "^6.3.5"
+    "vite": "^6.4.2"
   },
   "keywords": [
     "terminal",
